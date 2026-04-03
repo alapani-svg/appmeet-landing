@@ -1,0 +1,59 @@
+.counter-section {
+    padding: 80px 0;
+    background-color: #061237;
+    /* Navy Blue background from your design */
+    color: #ffffff;
+}
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.counter-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.counter-icon-white {
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    /* White icon boxes per design */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.counter-icon-white img {
+    width: 28px;
+    height: 28px;
+    /* Use a filter to make the black icons look purple/navy if needed */
+    filter: invert(28%) sepia(91%) saturate(2945%) hue-rotate(243deg) brightness(94%) contrast(97%);
+}
+
+.counter-item h3 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.counter-item p {
+    font-size: 1rem;
+    color: #b0b8d1;
+    /* Light blue-gray for the labels */
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .counter-grid {
+        grid-template-columns: 1fr 1fr;
+        /* 2x2 grid on tablets */
+        gap: 50px;
+    }
+}

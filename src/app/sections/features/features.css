@@ -1,0 +1,117 @@
+.features {
+    padding: 100px 0;
+    background-color: #f9faff;
+    /* Light grayish-blue background */
+    text-align: center;
+}
+
+.features-header {
+    margin-bottom: 60px;
+}
+
+.features-header .badge {
+    background-color: #5e3bee;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.features-header h2 {
+    color: #061237;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.features-header p {
+    color: #6b7280;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Grid Layout */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Feature Cards */
+.feature-card {
+    background: white;
+    padding: 50px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+/* Handling the Image Icons */
+.feature-icon {
+    width: 32px;
+    /* Adjust size as needed */
+    height: auto;
+    filter: brightness(0) invert(1);
+    /* Forces black icons to turn white */
+}
+
+/* Icon Box Background Colors */
+.icon-box.purple {
+    background-color: #5e3bee;
+}
+
+.icon-box.blue {
+    background-color: #5e3bee;
+}
+
+.icon-box.violet {
+    background-color: #5e3bee;
+}
+
+.feature-card h3 {
+    color: #061237;
+    margin-bottom: 15px;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: 0 auto;
+        gap: 20px;
+    }
+
+    .features-header h2 {
+        font-size: 2.2rem;
+    }
+}

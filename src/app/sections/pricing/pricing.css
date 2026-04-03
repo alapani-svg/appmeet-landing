@@ -1,0 +1,134 @@
+/* --- Base Section Styles --- */
+.pricing-section {
+    padding: 100px 0;
+    background-color: #f8faff;
+    /* Very light blue/gray background */
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.badge-pricing {
+    background-color: #5e3bee;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.pricing-header h2 {
+    font-size: 2.5rem;
+    color: #061237;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.pricing-header p {
+    color: #6b7280;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- Pricing Grid --- */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.pricing-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-top h3 {
+    color: #061237;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.card-top p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.price {
+    color: #061237;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.price .currency {
+    font-size: 1.5rem;
+    font-weight: 700;
+    vertical-align: top;
+}
+
+.price .amount {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.price .period {
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+/* --- Features List & Icons --- */
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    flex-grow: 1;
+    /* REMOVED filter from here so text stays gray */
+}
+
+.features-list li {
+    margin-bottom: 15px;
+    color: #6b7280;
+    /* Text remains gray per your request */
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.features-list img {
+    width: 16px;
+    height: 16px;
+    margin-right: 12px;
+    /* APPLY filter here to target ONLY the icon */
+    filter: invert(7%) sepia(85%) saturate(1915%) hue-rotate(218deg) brightness(91%) contrast(106%);
+}
+
+/* --- Buttons --- */
+.btn-buy {
+    background-color: #061237;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-buy:hover {
+    background-color: #5e3bee;
+}
+
+/* --- Responsive --- */
+@media (max-width: 991px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}

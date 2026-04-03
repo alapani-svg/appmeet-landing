@@ -1,0 +1,142 @@
+/* --- Community Section --- */
+.community-section {
+    background-color: #061237;
+    /* Dark Blue from your image */
+    padding: 80px 0 0 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.community-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.community-content {
+    display: flex;
+    align-items: flex-end;
+    gap: 50px;
+}
+
+.community-card {
+    background: #fff;
+    padding: 50px;
+    border-radius: 12px;
+    margin-bottom: 60px;
+    flex: 1;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.community-card span {
+    color: #5e3bee;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.community-card h3 {
+    color: #061237;
+    font-size: 28px;
+    margin: 15px 0 30px;
+    line-height: 1.3;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+    background: #f9fafb;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.subscribe-form input {
+    border: none;
+    background: transparent;
+    padding: 10px;
+    flex: 1;
+    outline: none;
+}
+
+.btn-subscribe {
+    background: #5e3bee;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* --- Dive In Section --- */
+.dive-in-section {
+    padding: 80px 0;
+    background-color: #f9fafb;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dive-text h3 {
+    font-size: 24px;
+    color: #061237;
+}
+
+.dive-text h2 {
+    font-size: 32px;
+    color: #5e3bee;
+    margin-top: 5px;
+}
+
+.dive-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-outline {
+    background: #061237;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* --- Primary Button (Purple) --- */
+.btn-primary {
+    background-color: #5e3bee;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: #4a2ecc;
+    /* Slightly darker purple on hover */
+    transform: translateY(-2px);
+}
+
+/* --- Secondary/Outline Button (Dark Blue) --- */
+.btn-outline {
+    background: #061237;
+    /* Matches the "Learn More" button in your image */
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.btn-outline:hover {
+    opacity: 0.9;
+}

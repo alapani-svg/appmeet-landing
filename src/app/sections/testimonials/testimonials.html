@@ -1,0 +1,134 @@
+<section class="testimonials-section">
+    <div class="container">
+        <div class="testimonials-header">
+            <span class="badge-testi">TESTIMONIALS</span>
+            <h2>10,000+ People Love Us</h2>
+            <p>
+                There are many variations of passages of Lorem Ipsum available, but the <br>
+                majority have suffered alteration in some form.
+            </p>
+        </div>
+
+        <div class="testimonials-grid scroll-container" id="testiGrid">
+            <div class="testi-card">
+                <div class="testi-user">
+                    <img src="assets/images/testi2.jpg" alt="User" class="user-thumb">
+                    <div class="user-meta">
+                        <h4>Aaron Almaraz</h4>
+                        <p>CEO & Founder at Gearat</p>
+                        <div class="stars">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-content">
+                    <p>Time is the most precious thing you have when bootstrapping. You can't take time to a ponder on
+                        design...</p>
+                </div>
+            </div>
+
+            <div class="testi-card">
+                <div class="testi-user">
+                    <img src="assets/images/testi5.jpg" alt="User" class="user-thumb">
+                    <div class="user-meta">
+                        <h4>Marieah Eagleston</h4>
+                        <p>Founder at Spicenet</p>
+                        <div class="stars">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-content">
+                    <p>Time is the most precious thing you have when bootstrapping. You can't take time to a ponder on
+                        design...</p>
+                </div>
+            </div>
+
+            <div class="testi-card">
+                <div class="testi-user">
+                    <img src="assets/images/testi3.jpg" alt="User" class="user-thumb">
+                    <div class="user-meta">
+                        <h4>Phet Putrie</h4>
+                        <p>Freelancer</p>
+                        <div class="stars">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-content">
+                    <p>Time is the most precious thing you have when bootstrapping. You can't take time to a ponder on
+                        design...</p>
+                </div>
+                <span class="quote-icon">"</span>
+            </div>
+
+            <div class="testi-card">
+                <div class="testi-user">
+                    <img src="assets/images/testi4.jpg" alt="User" class="user-thumb">
+                    <div class="user-meta">
+                        <h4>Shafiqul Islam</h4>
+                        <p>Product Manager</p>
+                        <div class="stars">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                            <img src="assets/icons/star.svg" alt="star" class="star-icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-content">
+                    <p>Time is the most precious thing you have when bootstrapping. You can't take time to a ponder on
+                        design...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testi-nav">
+            <button class="nav-btn prev active" id="btnPrev" onclick="scrollTesti(-330, this)">
+                <span class="material-icons"></span>
+            </button>
+            <button class="nav-btn next" id="btnNext" onclick="scrollTesti(330, this)">
+                <span class="material-icons"></span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function scrollTesti(amount, btn) {
+            const grid = document.getElementById('testiGrid');
+            grid.scrollBy({ left: amount, behavior: 'smooth' });
+
+            // Update button styles
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        // Add this inside your <script> to make the dots swap when scrolling manually
+            document.getElementById('testiGrid').addEventListener('scroll', function () {
+                const scrollLeft = this.scrollLeft;
+                const btnPrev = document.getElementById('btnPrev');
+                const btnNext = document.getElementById('btnNext');
+
+                if (scrollLeft > 100) {
+                    btnPrev.classList.remove('active');
+                    btnNext.classList.add('active');
+                } else {
+                    btnNext.classList.remove('active');
+                    btnPrev.classList.add('active');
+                }
+            });
+    </script>
+</section>

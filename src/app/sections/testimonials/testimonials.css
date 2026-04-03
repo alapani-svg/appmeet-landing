@@ -1,0 +1,167 @@
+/* --- Testimonials Section --- */
+.testimonials-section {
+    padding: 100px 0;
+    background-color: #f9fafb;
+}
+
+.testimonials-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.badge-testi {
+    background-color: #5e3bee;
+    color: #fff;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* --- Scroll Container --- */
+.testimonials-grid.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 20px 5px 40px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.testimonials-grid.scroll-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+/* --- Testi Card --- */
+.testi-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    flex: 0 0 calc(33.333% - 20px);
+    min-width: 300px;
+    transition: transform 0.3s ease;
+}
+
+.testi-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.user-thumb {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-meta h4 {
+    color: #061237;
+    margin: 0 0 2px 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.user-meta p {
+    color: #6b7280;
+    margin: 0 0 5px 0;
+    font-size: 0.85rem;
+}
+
+/* --- Star Icons --- */
+.stars {
+    display: flex;
+    gap: 4px;
+    margin-top: 5px;
+}
+
+.star-icon {
+    width: 14px;
+    height: 14px;
+    display: block;
+    filter: brightness(0) saturate(100%) invert(82%) sepia(53%) saturate(1478%) hue-rotate(354deg) brightness(103%) contrast(104%) drop-shadow(0 0 0 rgb(235, 188, 68));
+}
+
+.testi-content p {
+    color: #4b5563;
+    font-size: 1rem;
+    max-width: 600px;
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 0 auto;
+}
+
+/* --- FIXED Navigation Buttons (The "Swap" Logic) --- */
+/* --- Navigation Buttons (The Dots/Pills) --- */
+.testi-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+/* Base state for both buttons */
+.testi-nav .nav-btn {
+    appearance: none;
+    -webkit-appearance: none;
+    padding: 0;
+    outline: none;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+    display: block;
+
+    /* Inactive State: Small White Circle */
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ffffff !important;
+    /* Force white when not active */
+
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Active State: Higher specificity to force the swap */
+.testi-nav .nav-btn.active {
+    background-color: #5e3bee !important;
+    /* Force the Purple Swap */
+    border-color: #5e3bee !important;
+    width: 35px;
+    /* Becomes a pill */
+    border-radius: 20px;
+}
+
+/* Hover for inactive only */
+.testi-nav .nav-btn:hover:not(.active) {
+    border-color: #5e3bee;
+    background-color: #f3f0ff !important;
+}
+
+/* Ensure nothing inside the button shows up */
+.nav-btn .material-icons,
+.nav-btn span {
+    display: none !important;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .testi-card {
+        flex: 0 0 calc(50% - 15px);
+    }
+}
+
+@media (max-width: 768px) {
+    .testi-card {
+        flex: 0 0 85%;
+    }
+
+    .testi-nav {
+        margin-top: 25px;
+    }
+}
